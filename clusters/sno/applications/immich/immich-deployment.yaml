@@ -17,7 +17,7 @@ spec:
       serviceAccountName: immich
       initContainers:
         - name: init-permissions
-          image: registry.access.redhat.com/ubi8/ubi-minimal@sha256:ecc9eba659d04c56b12da3efb83483349d57aa08734ad3e64e9bd6128806c7cc
+          image: registry.access.redhat.com/ubi8/ubi-minimal@sha256:fce9262f5667a34fe42c72ccd0489f6b36c4870a19e0a54b90ec25d11e44e36a
           command: ["sh", "-c", "chown -R 1000:1000 /upload && chmod -R 775 /upload && chcon -R -t container_file_t /upload"]
           volumeMounts:
             - name: library
