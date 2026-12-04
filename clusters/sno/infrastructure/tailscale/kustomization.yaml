@@ -9,4 +9,4 @@ patches:
 images:
   - name: tailscale/k8s-operator
     newName: ghcr.io/tailscale/k8s-operator
-    newTag: v1.98.4@sha256:59060effe5baeeac7909f23871549fbbd9da78dd5b03af8c89bccb35ba46e93c
+    newTag: v1.106.4@sha256:0851bb0029d3bdf9f94ce94f7f407ab12a5392630effb39a7158d1b63dfcf78a
