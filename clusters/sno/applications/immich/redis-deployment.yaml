@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: redis
-          image: public.ecr.aws/docker/library/redis:8-alpine@sha256:9d317178eceac8454a2284a9e6df2466b93c745529947f0cd42a0fa9609d7005
+          image: public.ecr.aws/docker/library/redis:8-alpine@sha256:7c001f908c1ff6b7cb87fabf75dce17abea4de0f4a4a1e26d94a43a7c2a4ddb2
           ports:
             - containerPort: 6379
           command: ["redis-server", "--save", "", "--loglevel", "warning"]
