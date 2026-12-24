@@ -24,7 +24,7 @@ spec:
       enableServiceLinks: true
       containers:
         - name: esphome
-          image: "esphome/esphome:2026.7.4@sha256:4866347cb5b4f932a3ecf951ba49db662f565c634663efc9125f385d271e0565"
+          image: "esphome/esphome:2026.12.2@sha256:eea26faa83dd28f3ae78484ffad7c2b60fb4816fdb3a976e91a8a19aa8537ec7"
           imagePullPolicy: IfNotPresent
           env:
             - name: ESPHOME_DASHBOARD_USE_PING
